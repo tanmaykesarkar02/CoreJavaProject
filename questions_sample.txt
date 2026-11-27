@@ -1,0 +1,4 @@
+# category|question|A|B|C|D|correct|marks
+OOP|Which principle hides internal data?|Inheritance|Encapsulation|Polymorphism|Abstraction|B|1
+OOP|Method overriding is an example of?|Compile-time polymorphism|Runtime polymorphism|Overloading|Encapsulation|B|2
+Collections|Which map keeps insertion order?|HashMap|TreeMap|LinkedHashMap|Hashtable|C|1
